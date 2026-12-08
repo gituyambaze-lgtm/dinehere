@@ -1,0 +1,160 @@
+{
+  "brand": "DineHere",
+  "date": "2026-12-04",
+  "document_count": 15,
+  "total_pdf_pages": 85,
+  "documents": [
+    {
+      "id": "DH-01",
+      "title": "Master Product Requirements Document",
+      "file": "01_DineHere_Product_Requirements_v1.2",
+      "version": "1.2",
+      "owner": "Product",
+      "pages": 16,
+      "pdf": "01_DineHere_Product_Requirements_v1.2.pdf",
+      "markdown": "01_DineHere_Product_Requirements_v1.2.md"
+    },
+    {
+      "id": "DH-02",
+      "title": "Master Brand Identity Guidelines",
+      "file": "02_DineHere_Brand_Identity_v1.0",
+      "version": "1.0",
+      "owner": "Brand & product",
+      "pages": 6,
+      "pdf": "02_DineHere_Brand_Identity_v1.0.pdf",
+      "markdown": "02_DineHere_Brand_Identity_v1.0.md"
+    },
+    {
+      "id": "DH-03",
+      "title": "Master UI/UX Design System",
+      "file": "03_DineHere_Design_System_v1.0",
+      "version": "1.0",
+      "owner": "Design & frontend",
+      "pages": 6,
+      "pdf": "03_DineHere_Design_System_v1.0.pdf",
+      "markdown": "03_DineHere_Design_System_v1.0.md"
+    },
+    {
+      "id": "DH-04",
+      "title": "Business Model & Market Strategy",
+      "file": "04_DineHere_Business_Market_Strategy_v1.0",
+      "version": "1.0",
+      "owner": "Commercial",
+      "pages": 5,
+      "pdf": "04_DineHere_Business_Market_Strategy_v1.0.pdf",
+      "markdown": "04_DineHere_Business_Market_Strategy_v1.0.md"
+    },
+    {
+      "id": "DH-05",
+      "title": "User Roles & Permissions Specification",
+      "file": "05_DineHere_Roles_Permissions_v1.0",
+      "version": "1.0",
+      "owner": "Security & product",
+      "pages": 5,
+      "pdf": "05_DineHere_Roles_Permissions_v1.0.pdf",
+      "markdown": "05_DineHere_Roles_Permissions_v1.0.md"
+    },
+    {
+      "id": "DH-06",
+      "title": "Master System Architecture Document",
+      "file": "06_DineHere_System_Architecture_v1.0",
+      "version": "1.0",
+      "owner": "Architecture",
+      "pages": 5,
+      "pdf": "06_DineHere_System_Architecture_v1.0.pdf",
+      "markdown": "06_DineHere_System_Architecture_v1.0.md"
+    },
+    {
+      "id": "DH-07",
+      "title": "Database Architecture & Schema",
+      "file": "07_DineHere_Database_Schema_v1.0",
+      "version": "1.0",
+      "owner": "Data engineering",
+      "pages": 6,
+      "pdf": "07_DineHere_Database_Schema_v1.0.pdf",
+      "markdown": "07_DineHere_Database_Schema_v1.0.md"
+    },
+    {
+      "id": "DH-08",
+      "title": "Security Architecture Document",
+      "file": "08_DineHere_Security_Architecture_v1.0",
+      "version": "1.0",
+      "owner": "Security",
+      "pages": 4,
+      "pdf": "08_DineHere_Security_Architecture_v1.0.pdf",
+      "markdown": "08_DineHere_Security_Architecture_v1.0.md"
+    },
+    {
+      "id": "DH-09",
+      "title": "Core Module Engineering Specification",
+      "file": "09_DineHere_Core_Modules_v1.0",
+      "version": "1.0",
+      "owner": "Domain engineering",
+      "pages": 4,
+      "pdf": "09_DineHere_Core_Modules_v1.0.pdf",
+      "markdown": "09_DineHere_Core_Modules_v1.0.md"
+    },
+    {
+      "id": "DH-10",
+      "title": "API & Integration Specification",
+      "file": "10_DineHere_API_Integrations_v1.0",
+      "version": "1.0",
+      "owner": "Backend & integrations",
+      "pages": 6,
+      "pdf": "10_DineHere_API_Integrations_v1.0.pdf",
+      "markdown": "10_DineHere_API_Integrations_v1.0.md"
+    },
+    {
+      "id": "DH-11",
+      "title": "Developer Engineering Handbook",
+      "file": "11_DineHere_Developer_Handbook_v1.0",
+      "version": "1.0",
+      "owner": "Engineering",
+      "pages": 4,
+      "pdf": "11_DineHere_Developer_Handbook_v1.0.pdf",
+      "markdown": "11_DineHere_Developer_Handbook_v1.0.md"
+    },
+    {
+      "id": "DH-12",
+      "title": "Implementation Roadmap & Testing Strategy",
+      "file": "12_DineHere_Roadmap_Testing_v1.0",
+      "version": "1.0",
+      "owner": "Delivery & QA",
+      "pages": 5,
+      "pdf": "12_DineHere_Roadmap_Testing_v1.0.pdf",
+      "markdown": "12_DineHere_Roadmap_Testing_v1.0.md"
+    },
+    {
+      "id": "DH-13",
+      "title": "Financial Plan, Pricing & Unit Economics",
+      "file": "13_DineHere_Financial_Plan_v1.0",
+      "version": "1.0",
+      "owner": "Finance & commercial",
+      "pages": 4,
+      "pdf": "13_DineHere_Financial_Plan_v1.0.pdf",
+      "markdown": "13_DineHere_Financial_Plan_v1.0.md"
+    },
+    {
+      "id": "DH-14",
+      "title": "Legal, Privacy & Compliance Framework",
+      "file": "14_DineHere_Legal_Privacy_Compliance_v1.0",
+      "version": "1.0",
+      "owner": "Legal / privacy owner",
+      "pages": 4,
+      "pdf": "14_DineHere_Legal_Privacy_Compliance_v1.0.pdf",
+      "markdown": "14_DineHere_Legal_Privacy_Compliance_v1.0.md"
+    },
+    {
+      "id": "DH-15",
+      "title": "Restaurant Onboarding & Operations Handbook",
+      "file": "15_DineHere_Onboarding_Operations_v1.0",
+      "version": "1.0",
+      "owner": "Operations & support",
+      "pages": 5,
+      "pdf": "15_DineHere_Onboarding_Operations_v1.0.pdf",
+      "markdown": "15_DineHere_Onboarding_Operations_v1.0.md"
+    }
+  ],
+  "status": "Draft specifications; approved brand decisions retained",
+  "format_notes": "15 PDFs and corresponding editable Markdown sources; logo raster reference included"
+}

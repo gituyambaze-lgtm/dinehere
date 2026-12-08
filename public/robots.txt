@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /discover
+Allow: /business
+Allow: /pricing
+Allow: /about
+Allow: /how-it-works
+Allow: /partnerships
+Allow: /legal
+Disallow: /search
+Disallow: /login
+Disallow: /maintenance
+Disallow: /legal/archive/
+
+Sitemap: https://dinehere.rw/sitemap.xml
